@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# secrets
+.token
+token
+.env
+.env.*
+
+# secrets
+.token
+token
+.env
+.env.*
+
+# secrets
+.token
+token
+.env
+.env.*
